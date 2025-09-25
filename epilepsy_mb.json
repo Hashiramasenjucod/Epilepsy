@@ -1,0 +1,14 @@
+{
+  "name": "Epilepsy MB",
+  "max_quantity_per_request": 5,
+  "medicines": [
+    {
+      "name": "Lamictin 100mg",
+      "code": "LAM100"
+    },
+    {
+      "name": "Lamictin 200mg",
+      "code": "LAM200"
+    }
+  ]
+}
